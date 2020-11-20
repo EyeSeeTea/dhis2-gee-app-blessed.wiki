@@ -14,6 +14,7 @@ In order to make the app work it is necessary to install the Google Earth Engine
 
 Once the GEE api key is installed it's the turn for the GEE Apps to be installed. These are normal DHIS2 apps, and they are available from the [DHIS2 Apps Hub](https://apps.dhis2.org/)
 
+![GEE Apps icons in DHIS2 Apps Hub](https://user-images.githubusercontent.com/10931645/99850389-92478880-2b7d-11eb-8e6a-67b9578ab745.png)
 
 You can either install from the Apps Hub or go to this repository and get [the latest available release](https://github.com/EyeSeeTea/dhis2-gee-app-blessed/releases). If you choose option 2, don't forget to use DHIS2 apps manager to select the zip file you downloaded, to install the app.
 
