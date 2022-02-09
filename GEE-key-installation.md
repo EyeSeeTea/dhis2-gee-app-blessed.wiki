@@ -6,7 +6,7 @@
 In order to make the app work it is necessary to install the Google Earth Engine account key. To do so, please follow these steps:
 - Create the google earth engine account
 - Follow the [following steps](https://developers.google.com/earth-engine/guides/app_key) to obtain the API key (json file)
-- Place that API key in the server, in the same folder than the dhis.conf file for the DHIS2 instance you want to use it
+- Place that API key in the server, in the same folder than the dhis.conf file for the DHIS2 instance you want to use it with the name ``dhis-google-auth.json``
 - Restart the instance 
 - Test it worked, by querying the following API call from a browser:`https://<your-instance-URL>/api/tokens/google`. If you receive an answer and not a failure, the configuration worked.
 
